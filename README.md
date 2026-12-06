@@ -1,4 +1,4 @@
-<div align="center" background="./fullscreen_animated_bg.svg">
+<div align="center">
 
 # $\color{#00e5ff}{\text{GITHUB COLOR PALETTE}}$
 
