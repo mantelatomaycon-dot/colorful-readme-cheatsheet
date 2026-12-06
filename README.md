@@ -2,22 +2,6 @@
 
 # $\color{#00e5ff}{\text{GITHUB COLOR PALETTE}}$
 
-### $\color{#ff007f}{\text{[}} \space \color{#00ff88}{\textbf{SOLID COLORED BACKGROUNDS (ANSI)}} \space \color{#ff007f}{\text{]}}$
-
-</div>
-
-```ansi
- [46;30m   CYAN BACKGROUND (#00e5ff)    [0m   [42;30m   GREEN BACKGROUND (#00ff88)    [0m   [45;37m   PINK BACKGROUND (#ff007f)    [0m
-
- [43;30m  YELLOW BACKGROUND (#ffeb3b)   [0m   [41;37m    RED BACKGROUND (#ff3333)     [0m   [44;37m    BLUE BACKGROUND (#3b82f6)     [0m
-```
-
-<br>
-
----
-
-<div align="center">
-
 ### $\color{#ff007f}{\text{[}} \space \color{#00ff88}{\textbf{NEON AND VIBRANT TEXT COLORS}} \space \color{#ff007f}{\text{]}}$
 
 $\color{#00e5ff}{\textbf{■ NEON CYAN (\\#00e5ff)}}$ $\quad$ $\color{#00ff88}{\textbf{■ MINT GREEN (\\#00ff88)}}$ $\quad$ $\color{#ff007f}{\textbf{■ HOT PINK (\\#ff007f)}}$
