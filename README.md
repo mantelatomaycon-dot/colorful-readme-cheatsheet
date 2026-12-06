@@ -2,21 +2,15 @@
 
 # $\color{#00e5ff}{\text{GITHUB COLOR PALETTE}}$
 
-### $\color{#ff007f}{\text{[}} \space \color{#00ff88}{\textbf{SOLID COLORED BACKGROUNDS (ANSI)}} \space \color{#ff007f}{\text{]}}$
+### $\color{#ff007f}{\text{[}} \space \color{#00ff88}{\textbf{SOLID COLORED BACKGROUNDS}} \space \color{#ff007f}{\text{]}}$
 
-</div>
-
-```ansi
- [46;30m   CYAN BACKGROUND (#00e5ff)    [0m   [42;30m   GREEN BACKGROUND (#00ff88)    [0m   [45;37m   PINK BACKGROUND (#ff007f)    [0m
-
- [43;30m  YELLOW BACKGROUND (#ffeb3b)   [0m   [41;37m    RED BACKGROUND (#ff3333)     [0m   [44;37m    BLUE BACKGROUND (#3b82f6)     [0m
-```
+$\colorbox{#00e5ff}{\color{#000000}{\textbf{\quad CYAN BACKGROUND (\\#00e5ff) \quad}}}$ $\quad$ $\colorbox{#00ff88}{\color{#000000}{\textbf{\quad GREEN BACKGROUND (\\#00ff88) \quad}}}$ $\quad$ $\colorbox{#ff007f}{\color{#ffffff}{\textbf{\quad PINK BACKGROUND (\\#ff007f) \quad}}}$
+<br><br>
+$\colorbox{#ffeb3b}{\color{#000000}{\textbf{\quad YELLOW BACKGROUND (\\#ffeb3b) \quad}}}$ $\quad$ $\colorbox{#ff3333}{\color{#ffffff}{\textbf{\quad RED BACKGROUND (\\#ff3333) \quad}}}$ $\quad$ $\colorbox{#3b82f6}{\color{#ffffff}{\textbf{\quad BLUE BACKGROUND (\\#3b82f6) \quad}}}$
 
 <br>
 
 ---
-
-<div align="center">
 
 ### $\color{#ff007f}{\text{[}} \space \color{#00ff88}{\textbf{NEON AND VIBRANT TEXT COLORS}} \space \color{#ff007f}{\text{]}}$
 
@@ -48,5 +42,5 @@ $\color{#fde047}{\textbf{■ PASTEL YELLOW (\\#fde047)}}$ $\quad$ $\color{#d8b4f
 + STATUS: ALL COLOR MODULES ACTIVE AND RUNNING
 ! NOTICE: CLEAN COLORFUL EXAMPLE LAYOUT
 - WARNING: ZERO GRAY PLAIN TEXT ALLOWED HERE
-# INFO: STANDARD COLORFUL EXAMPLE LAYOUT
+@@ INFO: STANDARD COLORFUL EXAMPLE LAYOUT @@
 ```
