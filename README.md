@@ -35,11 +35,10 @@ $\color{#fde047}{\textbf{⬛︎ PASTEL YELLOW (\\#fde047)}}$ $\quad$ $\color{#d8
 @@ PURPLE @@
 ```
 
-```ansi
- [1;30;106m  NEON CYAN   [0m
- [1;30;102m  MINT GREEN   [0m
- [1;97;105m  HOT PINK   [0m
- [1;30;103m  ELECTRIC YELLOW   [0m
- [1;97;101m  ALERT RED   [0m
- [1;97;104m  ROYAL BLUE   [0m
-```
+<div align="center">
+
+$\colorbox{#00e5ff}{\color{#000000}{\textbf{ NEON CYAN }}}$ $\quad$ $\colorbox{#00ff88}{\color{#000000}{\textbf{ MINT GREEN }}}$ $\quad$ $\colorbox{#ff007f}{\color{#ffffff}{\textbf{ HOT PINK }}}$
+<br>
+$\colorbox{#ffeb3b}{\color{#000000}{\textbf{ ELECTRIC YELLOW }}}$ $\quad$ $\colorbox{#a855f7}{\color{#ffffff}{\textbf{ VIBRANT PURPLE }}}$ $\quad$ $\colorbox{#ff3333}{\color{#ffffff}{\textbf{ ALERT RED }}}$
+
+</div>
