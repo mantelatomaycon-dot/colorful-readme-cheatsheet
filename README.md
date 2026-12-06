@@ -1,5 +1,7 @@
 <div align="center">
 
+<img src="./fullscreen_animated_bg.svg" alt="Fullscreen Animated Background">
+
 # $\color{#00e5ff}{\text{GITHUB COLOR PALETTE}}$
 
 ### $\color{#ff007f}{\text{[}} \space \color{#00ff88}{\textbf{NEON AND VIBRANT TEXT COLORS}} \space \color{#ff007f}{\text{]}}$
