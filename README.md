@@ -37,8 +37,8 @@ $\color{#fde047}{\textbf{⬛︎ PASTEL YELLOW (\\#fde047)}}$ $\quad$ $\color{#d8
 
 <div align="center">
 
-$\colorbox{#00e5ff}{\color{#000000}{\textbf{ NEON CYAN }}}$ $\quad$ $\colorbox{#00ff88}{\color{#000000}{\textbf{ MINT GREEN }}}$ $\quad$ $\colorbox{#ff007f}{\color{#ffffff}{\textbf{ HOT PINK }}}$
+$\color{#00e5ff}{\text{████████████}}$ $\quad$ $\color{#00ff88}{\text{████████████}}$ $\quad$ $\color{#ff007f}{\text{████████████}}$
 <br>
-$\colorbox{#ffeb3b}{\color{#000000}{\textbf{ ELECTRIC YELLOW }}}$ $\quad$ $\colorbox{#a855f7}{\color{#ffffff}{\textbf{ VIBRANT PURPLE }}}$ $\quad$ $\colorbox{#ff3333}{\color{#ffffff}{\textbf{ ALERT RED }}}$
+$\color{#00e5ff}{\textbf{NEON CYAN}}$ $\quad\quad$ $\color{#00ff88}{\textbf{MINT GREEN}}$ $\quad\quad$ $\color{#ff007f}{\textbf{HOT PINK}}$
 
 </div>
