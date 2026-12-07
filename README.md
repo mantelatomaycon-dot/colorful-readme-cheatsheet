@@ -34,11 +34,3 @@ $\color{#fde047}{\textbf{⬛︎ PASTEL YELLOW (\\#fde047)}}$ $\quad$ $\color{#d8
 - RED
 @@ PURPLE @@
 ```
-
-<div align="center">
-
-$\color{#00e5ff}{\text{████████████}}$ $\quad$ $\color{#00ff88}{\text{████████████}}$ $\quad$ $\color{#ff007f}{\text{████████████}}$
-<br>
-$\color{#00e5ff}{\textbf{NEON CYAN}}$ $\quad\quad$ $\color{#00ff88}{\textbf{MINT GREEN}}$ $\quad\quad$ $\color{#ff007f}{\textbf{HOT PINK}}$
-
-</div>
