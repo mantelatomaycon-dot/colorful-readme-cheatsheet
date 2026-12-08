@@ -1,5 +1,7 @@
 <div align="center">
 
+$$\color{#00ff00}{\boxed{\color{#050a05}{\rule{28em}{10em}}}}$$
+
 # $\color{#00e5ff}{\text{GITHUB COLOR PALETTE}}$
 
 ### $\color{#ff007f}{\text{[}} \space \color{#00ff88}{\textbf{NEON AND VIBRANT TEXT COLORS}} \space \color{#ff007f}{\text{]}}$
