@@ -1,6 +1,6 @@
 <div align="center">
 
-$$\color{#00ff00}{\boxed{\color{#050a05}{\rule{28em}{10em}}}}$$
+$$\color{#00ff00}{\boxed{\color{#050a05}{\rule{52em}{150em}}}}$$
 
 # $\color{#00e5ff}{\text{GITHUB COLOR PALETTE}}$
 
